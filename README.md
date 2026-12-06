@@ -130,7 +130,7 @@ The `try_*.py` and `setup_check.py` files used while learning are small helper s
 1. **Download the project**
 
    ```
-   git clone https://github.com/YOUR_USERNAME/CodeAlpha_FAQChatbot.git
+   [git clone https://github.com/YOUR_USERNAME/CodeAlpha_FAQChatbot.git](https://github.com/Nilay-N-Dhruv/CodeAlpha_FAQChatbot.git)
    cd CodeAlpha_FAQChatbot
    ```
 
