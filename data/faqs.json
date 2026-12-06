@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "category": "Python",
+    "question": "What is Python?",
+    "alternate_questions": ["Tell me about Python", "Define Python programming language"],
+    "answer": "Python is a popular programming language used in web development, artificial intelligence, automation, and data science. It is known for simple, readable code, which makes it a great first language."
+  },
+  {
+    "id": 2,
+    "category": "Python",
+    "question": "How can I learn Python?",
+    "alternate_questions": ["How to learn Python as a beginner", "What is the best way to start learning Python", "Where should I begin with Python"],
+    "answer": "You can start learning Python by understanding variables, data types, conditional statements, loops, functions, and practical projects. Practice a little every day and build small programs as you learn."
+  },
+  {
+    "id": 3,
+    "category": "Python",
+    "question": "Is Python free to use?",
+    "alternate_questions": ["Do I have to pay for Python", "Is Python open source"],
+    "answer": "Yes. Python is free and open source. You can download it, use it, and share your programs at no cost."
+  },
+  {
+    "id": 4,
+    "category": "Python",
+    "question": "How do I install Python?",
+    "alternate_questions": ["How to download Python", "Python installation steps"],
+    "answer": "Download the installer from python.org, run it, and tick the box 'Add Python to PATH' before installing. Then open a terminal and type python --version to check that it works."
+  },
+  {
+    "id": 5,
+    "category": "Python",
+    "question": "What is a variable in Python?",
+    "alternate_questions": ["Explain variables in Python", "How do I store a value in Python"],
+    "answer": "A variable is a name that stores a value, such as age = 20. You can use the name later in your program to read or change the value."
+  },
+  {
+    "id": 6,
+    "category": "Python",
+    "question": "What are data types in Python?",
+    "alternate_questions": ["List the basic data types in Python", "What kinds of values does Python support"],
+    "answer": "Data types describe the kind of value a variable holds. Common types are int (whole numbers), float (decimal numbers), str (text), bool (True or False), list, tuple, and dict."
+  },
+  {
+    "id": 7,
+    "category": "Python",
+    "question": "What is a list in Python?",
+    "alternate_questions": ["Explain Python lists", "How do I store many items in one variable"],
+    "answer": "A list is an ordered collection of items written in square brackets, such as [1, 2, 3]. You can add, remove, and change items in a list."
+  },
+  {
+    "id": 8,
+    "category": "Python",
+    "question": "What is a dictionary in Python?",
+    "alternate_questions": ["Explain Python dictionaries", "What are key value pairs in Python"],
+    "answer": "A dictionary stores data as key and value pairs inside curly braces, such as {'name': 'Asha', 'age': 20}. You use the key to look up its value quickly."
+  },
+  {
+    "id": 9,
+    "category": "Python",
+    "question": "What is a function in Python?",
+    "alternate_questions": ["Explain functions in Python", "How do I create a function in Python"],
+    "answer": "A function is a reusable block of code that does one job. You create it with the def keyword, give it a name, and call it whenever you need it."
+  },
+  {
+    "id": 10,
+    "category": "Python",
+    "question": "What is a loop in Python?",
+    "alternate_questions": ["Explain for loop and while loop", "How do I repeat code in Python"],
+    "answer": "A loop repeats a block of code. A for loop goes through items one by one, and a while loop keeps repeating as long as a condition is true."
+  },
+  {
+    "id": 11,
+    "category": "Python",
+    "question": "What is the difference between a list and a tuple?",
+    "alternate_questions": ["List versus tuple in Python", "When should I use a tuple instead of a list"],
+    "answer": "A list can be changed after it is created, but a tuple cannot. Lists use square brackets and tuples use round brackets. Use a tuple for data that should not change."
+  },
+  {
+    "id": 12,
+    "category": "Python",
+    "question": "What is a virtual environment?",
+    "alternate_questions": ["Why should I use venv in Python", "How do I keep project packages separate"],
+    "answer": "A virtual environment is a private space for one project's Python packages. It stops different projects from clashing. Create one with python -m venv venv."
+  },
+  {
+    "id": 13,
+    "category": "Python",
+    "question": "What is pip?",
+    "alternate_questions": ["How do I install Python packages", "What does pip install do"],
+    "answer": "pip is Python's package installer. The command pip install package_name downloads and installs a library so you can use it in your programs."
+  },
+  {
+    "id": 14,
+    "category": "Python",
+    "question": "What is object-oriented programming?",
+    "alternate_questions": ["Explain OOP in Python", "What are classes and objects"],
+    "answer": "Object-oriented programming organizes code into classes and objects. A class is a blueprint, and an object is something built from that blueprint, with its own data and actions."
+  },
+  {
+    "id": 15,
+    "category": "Artificial Intelligence",
+    "question": "What is Artificial Intelligence?",
+    "alternate_questions": ["Define AI", "Explain artificial intelligence in simple words"],
+    "answer": "Artificial Intelligence (AI) is the field of building computer systems that can do tasks that normally need human intelligence, such as understanding language, recognizing images, and making decisions."
+  },
+  {
+    "id": 16,
+    "category": "Machine Learning",
+    "question": "What is Machine Learning?",
+    "alternate_questions": ["Define machine learning", "Explain ML in simple words"],
+    "answer": "Machine Learning is a part of AI where computers learn patterns from data instead of following fixed rules. The more good data a model learns from, the better it usually performs."
+  },
+  {
+    "id": 17,
+    "category": "Machine Learning",
+    "question": "What is the difference between AI and Machine Learning?",
+    "alternate_questions": ["AI versus ML", "Is machine learning the same as artificial intelligence"],
+    "answer": "AI is the big goal of making machines act intelligently. Machine Learning is one way to reach that goal, by letting machines learn from data. All machine learning is AI, but not all AI is machine learning."
+  },
+  {
+    "id": 18,
+    "category": "Machine Learning",
+    "question": "What is Deep Learning?",
+    "alternate_questions": ["Explain deep learning", "How is deep learning different from machine learning"],
+    "answer": "Deep Learning is a type of machine learning that uses neural networks with many layers. It works well for images, speech, and language, but usually needs a lot of data."
+  },
+  {
+    "id": 19,
+    "category": "Machine Learning",
+    "question": "What is a neural network?",
+    "alternate_questions": ["Explain neural networks", "How does an artificial neural network work"],
+    "answer": "A neural network is a computer model loosely inspired by the brain. It has layers of connected nodes that pass numbers to each other and adjust their connections while learning."
+  },
+  {
+    "id": 20,
+    "category": "Artificial Intelligence",
+    "question": "What is Natural Language Processing?",
+    "alternate_questions": ["Define NLP", "How do computers understand human language"],
+    "answer": "Natural Language Processing (NLP) is the area of AI that helps computers work with human language. It is used in chatbots, translators, spell checkers, and search engines."
+  },
+  {
+    "id": 21,
+    "category": "Machine Learning",
+    "question": "What is supervised learning?",
+    "alternate_questions": ["Explain supervised machine learning", "What is learning from labeled data"],
+    "answer": "In supervised learning, the model learns from examples that already have the correct answer (labels), such as emails marked spam or not spam. It then predicts the answer for new data."
+  },
+  {
+    "id": 22,
+    "category": "Machine Learning",
+    "question": "What is unsupervised learning?",
+    "alternate_questions": ["Explain unsupervised machine learning", "What is learning from unlabeled data"],
+    "answer": "In unsupervised learning, the data has no labels. The model looks for hidden patterns by itself, such as grouping similar customers together (clustering)."
+  },
+  {
+    "id": 23,
+    "category": "Machine Learning",
+    "question": "What is reinforcement learning?",
+    "alternate_questions": ["Explain reinforcement learning", "How do agents learn from rewards"],
+    "answer": "In reinforcement learning, an agent learns by trying actions and receiving rewards or penalties. Over time it learns which actions give the best results, like a game-playing program."
+  },
+  {
+    "id": 24,
+    "category": "Machine Learning",
+    "question": "What is overfitting?",
+    "alternate_questions": ["Why does my model perform badly on new data", "Explain overfitting in machine learning"],
+    "answer": "Overfitting happens when a model memorizes its training data too closely, so it performs well on that data but poorly on new data. More data and simpler models can help."
+  },
+  {
+    "id": 25,
+    "category": "Machine Learning",
+    "question": "What is training data?",
+    "alternate_questions": ["What is the difference between training and testing data", "Why do we split data into train and test sets"],
+    "answer": "Training data is the data a model learns from. Testing data is kept separate and used afterwards to check how well the model works on data it has never seen."
+  },
+  {
+    "id": 26,
+    "category": "Data Science",
+    "question": "What is a dataset?",
+    "alternate_questions": ["Define dataset", "What is data in machine learning"],
+    "answer": "A dataset is an organized collection of data, often shown as a table with rows (records) and columns (features). Datasets are used to train and test models."
+  },
+  {
+    "id": 27,
+    "category": "Data Science",
+    "question": "What is Data Science?",
+    "alternate_questions": ["Define data science", "What does a data scientist do"],
+    "answer": "Data Science is the practice of collecting, cleaning, analyzing, and visualizing data to find useful insights and help people make better decisions."
+  },
+  {
+    "id": 28,
+    "category": "Data Science",
+    "question": "What is Pandas?",
+    "alternate_questions": ["What is the Pandas library", "How do I work with tables of data in Python"],
+    "answer": "Pandas is a Python library for working with table-like data. It lets you load files such as CSV, clean data, filter rows, and calculate summaries easily."
+  },
+  {
+    "id": 29,
+    "category": "Data Science",
+    "question": "What is NumPy?",
+    "alternate_questions": ["What is the NumPy library", "How do I do fast math on arrays in Python"],
+    "answer": "NumPy is a Python library for fast numerical work. Its main feature is the array, which stores numbers efficiently and supports quick mathematical operations."
+  },
+  {
+    "id": 30,
+    "category": "Machine Learning",
+    "question": "What is scikit-learn?",
+    "alternate_questions": ["What is sklearn", "Which Python library is used for machine learning"],
+    "answer": "scikit-learn is a popular Python library for machine learning. It provides ready-made tools for classification, regression, clustering, text processing, and model evaluation."
+  },
+  {
+    "id": 31,
+    "category": "Artificial Intelligence",
+    "question": "What is NLTK?",
+    "alternate_questions": ["What is the Natural Language Toolkit", "Which Python library is used for text processing"],
+    "answer": "NLTK (Natural Language Toolkit) is a Python library for working with text. It offers tools for tokenizing, removing stop words, and normalizing words."
+  },
+  {
+    "id": 32,
+    "category": "Artificial Intelligence",
+    "question": "What is tokenization?",
+    "alternate_questions": ["Explain tokenization in NLP", "How do I split a sentence into words"],
+    "answer": "Tokenization means splitting text into smaller pieces called tokens, usually words. For example, the sentence 'what is python' becomes the tokens what, is, and python."
+  },
+  {
+    "id": 33,
+    "category": "Artificial Intelligence",
+    "question": "What are stop words?",
+    "alternate_questions": ["Why do we remove stop words", "Explain stop words in NLP"],
+    "answer": "Stop words are very common words like is, the, and a that carry little meaning. Removing them helps a program focus on the important words in a sentence."
+  },
+  {
+    "id": 34,
+    "category": "Artificial Intelligence",
+    "question": "What is TF-IDF?",
+    "alternate_questions": ["Explain TF-IDF vectorization", "How does TF-IDF turn text into numbers"],
+    "answer": "TF-IDF turns text into numbers by scoring how important each word is. TF counts how often a word appears in a sentence, and IDF lowers the score of words that appear in almost every document."
+  },
+  {
+    "id": 35,
+    "category": "Artificial Intelligence",
+    "question": "What is cosine similarity?",
+    "alternate_questions": ["How do we measure similarity between two texts", "Explain cosine similarity in NLP"],
+    "answer": "Cosine similarity measures how alike two lists of numbers are, from 0 (nothing in common) to 1 (identical direction). It is often used to find which stored text is closest to a user's question."
+  },
+  {
+    "id": 36,
+    "category": "Artificial Intelligence",
+    "question": "What is a chatbot?",
+    "alternate_questions": ["How does a chatbot work", "Define chatbot"],
+    "answer": "A chatbot is a program that talks with people through text or voice. Some chatbots answer from a fixed set of FAQs, and others generate new replies using large language models."
+  },
+  {
+    "id": 37,
+    "category": "Artificial Intelligence",
+    "question": "What is a Large Language Model?",
+    "alternate_questions": ["What is an LLM", "How do models like ChatGPT work"],
+    "answer": "A Large Language Model (LLM) is a very large neural network trained on huge amounts of text. It learns to predict and generate language, which lets it write, summarize, and answer questions."
+  },
+  {
+    "id": 38,
+    "category": "Tools",
+    "question": "What is Streamlit?",
+    "alternate_questions": ["How do I build a web app with Python", "What is the Streamlit library"],
+    "answer": "Streamlit is a Python library for building simple web apps and dashboards using only Python code, without needing HTML, CSS, or JavaScript."
+  },
+  {
+    "id": 39,
+    "category": "Tools",
+    "question": "What is Git?",
+    "alternate_questions": ["Explain version control", "What does git commit do"],
+    "answer": "Git is a version control tool that saves the history of your code. It lets you track changes, go back to older versions, and work with other people safely."
+  },
+  {
+    "id": 40,
+    "category": "Tools",
+    "question": "What is GitHub?",
+    "alternate_questions": ["How do I share my code online", "What is the difference between Git and GitHub"],
+    "answer": "GitHub is a website that stores Git repositories online. You can use it to back up your projects, share them with others, and show your work to employers."
+  },
+  {
+    "id": 41,
+    "category": "Tools",
+    "question": "What is an API?",
+    "alternate_questions": ["Explain application programming interface", "How do two programs talk to each other"],
+    "answer": "An API (Application Programming Interface) is a way for one program to ask another program to do a job. For example, a translation API receives text and sends back the translated text."
+  },
+  {
+    "id": 42,
+    "category": "Tools",
+    "question": "What is JSON?",
+    "alternate_questions": ["Explain the JSON format", "How do I store data in a text file for programs"],
+    "answer": "JSON is a simple text format for storing and sending data. It uses key and value pairs and lists, and almost every programming language can read it."
+  },
+  {
+    "id": 43,
+    "category": "Tools",
+    "question": "What is a Jupyter Notebook?",
+    "alternate_questions": ["How do I run Python code in small cells", "What is Jupyter used for"],
+    "answer": "A Jupyter Notebook is an interactive document where you can write and run Python code in small cells and see the results right below. It is popular for data science and learning."
+  },
+  {
+    "id": 44,
+    "category": "Career",
+    "question": "What skills do I need to start a career in AI?",
+    "alternate_questions": ["How can I become an AI engineer", "What should I study for artificial intelligence"],
+    "answer": "A good start is Python programming, basic math (statistics and linear algebra), and the basics of machine learning. Then build small projects and share them on GitHub."
+  }
+]
