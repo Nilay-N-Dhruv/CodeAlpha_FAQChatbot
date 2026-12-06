@@ -1,13 +1,11 @@
-"""FAQ Chatbot: a simple chat screen.
+#Run with:  streamlit run app.py
 
-Run with:  streamlit run app.py
-"""
 
 import streamlit as st
 
 from chatbot.response import FAQChatbot, confidence_label
 
-st.set_page_config(page_title="FAQ Chatbot", page_icon="🤖", layout="centered")
+st.set_page_config(page_title="FAQ Chatbot", layout="centered")
 
 WELCOME = (
     "Hi! Ask me about Python, AI, machine learning, data science, or tools "
@@ -15,7 +13,7 @@ WELCOME = (
 )
 
 
-# ---------- LOAD THE CHATBOT (once) ----------
+#  LOAD THE CHATBOT
 
 @st.cache_resource(show_spinner="Loading chatbot...")
 def load_chatbot():
@@ -30,7 +28,7 @@ except Exception as error:
     st.stop()
 
 
-# ---------- THE APP'S NOTEBOOK (session state) ----------
+# THE APP'S NOTEBOOK 
 
 if "messages" not in st.session_state:
     st.session_state.messages = []  # the chat history
@@ -46,8 +44,6 @@ def clear_chat():
     st.session_state.messages = []
     st.session_state.pending = None
 
-
-# ---------- HANDLE A NEW QUESTION ----------
 
 typed = st.chat_input("Type your question here...", max_chars=500)
 question = st.session_state.pending or typed
@@ -73,15 +69,13 @@ if question:
     )
 
 
-# ---------- HEADER ----------
-
 title_column, button_column = st.columns([4, 1], vertical_alignment="center")
-title_column.title("🤖 FAQ Chatbot")
+title_column.title("FAQ Chatbot")
+st.caption("Name:Nilay Dhruv")
+st.caption("Student_ID: CA/DF1/437354")
+
 if st.session_state.messages:
-    button_column.button("🗑️ Clear chat", on_click=clear_chat)
-
-
-# ---------- CONVERSATION ----------
+    button_column.button("Clear chat", on_click=clear_chat)
 
 with st.chat_message("assistant"):
     st.write(WELCOME)
@@ -99,7 +93,6 @@ for message in st.session_state.messages:
             st.caption("Maybe you meant: " + " | ".join(reply["related"]))
 
 
-# ---------- SUGGESTIONS (only while the chat is empty) ----------
 
 if not st.session_state.messages:
     st.write("**Try one of these:**")
