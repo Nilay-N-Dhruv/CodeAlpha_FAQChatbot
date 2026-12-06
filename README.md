@@ -250,7 +250,7 @@ The tests cover text cleaning, the dataset, TF-IDF, cosine similarity, replies, 
 | **Internship**  | CodeAlpha, Artificial Intelligence |
 | **Task**        |         Task 2: FAQ Chatbot        |
 | **Author**      |            Nilay Dhruv             |
-| ** Student ID** |           CA/DF1/437354            |
+| **Student ID**  |           CA/DF1/437354            |
 
 - GitHub: https://github.com/Nilay-Dhruv
 - LinkedIn: https://www.linkedin.com/in/nilay-dhruv-89837b295
